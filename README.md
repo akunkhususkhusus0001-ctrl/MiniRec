@@ -1,0 +1,2 @@
+# MiniRec
+Aplikasi perekam layar
